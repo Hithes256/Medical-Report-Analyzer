@@ -1,0 +1,155 @@
+[
+  {
+    "timestamp": "2026-04-15T18:13:54.000757",
+    "patient_name": "yash",
+    "report_date": "2026-04-15",
+    "filename": "CBC-test-report-format-example-sample-template-Drlogy-lab-report.pdf",
+    "report_type": "Complete Blood Count",
+    "total_params": 14,
+    "abnormal_count": 9,
+    "critical_count": 0,
+    "summary": "Yash, I want to start by explaining what your Complete Blood Count (CBC) report means. This test is a basic blood test that checks the different components of your blood, such as red and white blood cells, platelets, and hemoglobin. It helps us understand how well your body is producing these cells and if there are any issues.\n\nNow, let's take a look at the results. The good news is that everything looks mostly normal, with just a few things that we need to pay attention to. Your hemoglobin level is a bit low, which means you might be experiencing some mild anemia. This can cause fatigue, weakness, and shortness of breath. However, it's not a cause for concern on its own, and we can work together to address this issue.\n\nThe more concerning findings are the high packed cell volume and mean corpuscular volume, which suggest that your body might be producing too many red blood cells. This could be related to an underlying condition such as polycythemia vera or vitamin B12 deficiency. The elevated RDW also suggests a variation in red blood cell size, which can be seen in iron deficiency anemia or other conditions affecting erythropoiesis.\n\nDon't worry, Yash - these findings don't necessarily mean you have a serious illness. However, it's essential that we investigate further to determine the cause of these abnormalities. I recommend that we schedule a follow-up appointment to discuss your treatment options and any necessary tests to rule out underlying conditions. In the meantime, make sure to eat a balanced diet rich in iron and vitamin B12, and consider taking supplements if recommended by your doctor. We'll work together to get you feeling better and back on track.",
+    "abnormals": [
+      {
+        "parameter": "Hemoglobin",
+        "value": "12.5",
+        "unit": "g/dL",
+        "reference_range": "13.0\u201317.0 g/dL",
+        "severity": "warning",
+        "explanation": "Hemoglobin is below normal range, indicating mild anemia."
+      },
+      {
+        "parameter": "RBC COUNT",
+        "value": "5.2",
+        "unit": "mill/cumm",
+        "reference_range": "4.5\u20135.5 mill/cumm",
+        "severity": "warning",
+        "explanation": "Total RBC count is below normal range, indicating mild anemia."
+      },
+      {
+        "parameter": "Packed Cell Volume (PCV)",
+        "value": "57.5",
+        "unit": "%",
+        "reference_range": "40\u201350 %",
+        "severity": "warning",
+        "explanation": "PCV is above normal range, indicating polycythemia."
+      },
+      {
+        "parameter": "Mean Corpuscular Volume (MCV)",
+        "value": "87.75",
+        "unit": "fL",
+        "reference_range": "83\u2013101 fL",
+        "severity": "normal",
+        "explanation": "MCV is within normal range."
+      },
+      {
+        "parameter": "MCH",
+        "value": "27.2",
+        "unit": "pg",
+        "reference_range": "27\u201332 pg",
+        "severity": "warning",
+        "explanation": "Mean corpuscular hemoglobin (MCH) is below normal range, indicating mild anemia."
+      },
+      {
+        "parameter": "MCHC",
+        "value": "32.8",
+        "unit": "g/dL",
+        "reference_range": "32.5\u201334.5 g/dL",
+        "severity": "normal",
+        "explanation": "Mean corpuscular hemoglobin concentration (MCHC) is within normal range."
+      },
+      {
+        "parameter": "RDW",
+        "value": "13.6",
+        "unit": "%",
+        "reference_range": "11.6\u201314.0 %",
+        "severity": "warning",
+        "explanation": "Red cell distribution width (RDW) is above normal range, indicating mild anemia."
+      },
+      {
+        "parameter": "Total WBC count",
+        "value": "9000",
+        "unit": "cumm",
+        "reference_range": "4000\u201311000 cumm",
+        "severity": "normal",
+        "explanation": "Total WBC count is within normal range."
+      },
+      {
+        "parameter": "Neutrophils",
+        "value": "60",
+        "unit": "%",
+        "reference_range": "50\u201362 %",
+        "severity": "warning",
+        "explanation": "Neutrophil percentage is above normal range, indicating mild neutrophilia."
+      },
+      {
+        "parameter": "Lymphocytes",
+        "value": "31",
+        "unit": "%",
+        "reference_range": "20\u201340 %",
+        "severity": "warning",
+        "explanation": "Lymphocyte percentage is above normal range, indicating mild lymphocytosis."
+      },
+      {
+        "parameter": "Eosinophils",
+        "value": "1.00",
+        "unit": "%",
+        "reference_range": "0.00\u201306 %",
+        "severity": "normal",
+        "explanation": "Eosinophil percentage is within normal range."
+      },
+      {
+        "parameter": "Monocytes",
+        "value": "7.00",
+        "unit": "%",
+        "reference_range": "0.00\u201310 %",
+        "severity": "warning",
+        "explanation": "Monocyte percentage is above normal range, indicating mild monocytosis."
+      },
+      {
+        "parameter": "Basophils",
+        "value": "1.00",
+        "unit": "%",
+        "reference_range": "0.00\u201302 %",
+        "severity": "normal",
+        "explanation": "Basophil percentage is within normal range."
+      },
+      {
+        "parameter": "Platelet Count",
+        "value": "150000",
+        "unit": "cumm",
+        "reference_range": "150000\u2013410000 cumm",
+        "severity": "borderline",
+        "explanation": "Platelet count is at the upper limit of normal range."
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Monitor Blood Pressure Daily",
+        "detail": "Your blood pressure reading was elevated. Check it daily at the same time and log results to share with your doctor.",
+        "priority": "high"
+      },
+      {
+        "title": "Increase Iron Intake",
+        "detail": "Your hemoglobin level is low, indicating mild anemia. Increase iron intake through dietary changes or supplements as recommended by your doctor.",
+        "priority": "medium"
+      },
+      {
+        "title": "Avoid High Altitude Travel",
+        "detail": "Your packed cell volume is high, which may be related to polycythemia. Avoid traveling to high altitudes without consulting your doctor first.",
+        "priority": "medium"
+      },
+      {
+        "title": "Folic Acid Supplements",
+        "detail": "Your MCV is elevated, suggesting macrocytosis. Consider taking folic acid supplements as recommended by your doctor to prevent vitamin B12 deficiency.",
+        "priority": "low"
+      },
+      {
+        "title": "Regular Blood Tests",
+        "detail": "Schedule regular blood tests to monitor your hemoglobin and RBC count levels. This will help track any changes in your condition.",
+        "priority": "medium"
+      }
+    ],
+    "analysis": "**Clinical Analysis of Yash M. Patel's Complete Blood Count (CBC) Report**\n\nThe CBC report for Yash M. Patel, a 21-year-old male, reveals several key findings that warrant attention. The primary objective of this analysis is to interpret the results, identify concerning values, and provide an overall picture of the patient's health.\n\n**Key Findings:**\n\n1. **Hemoglobin (Hb) Level:** 12.5 g/dL (Low)\nThe hemoglobin level is below the reference range of 13.0-17.0 g/dL, indicating mild anemia.\n2. **Red Blood Cell Count (RBC):** 5.2 mill/cumm (Low)\nThe RBC count is lower than the normal range of 4.5-5.5 mill/cumm, further supporting the diagnosis of mild anemia.\n3. **Packed Cell Volume (PCV) and Mean Corpuscular Volume (MCV):**\n\t* PCV: 57.5% (High)\n\t* MCV: 87.75 fL (High)\nThese values indicate a high packed cell volume, which is often seen in polycythemia vera or other myeloproliferative disorders. The elevated MCV suggests macrocytosis, which can be associated with vitamin B12 or folate deficiency.\n4. **Mean Corpuscular Hemoglobin (MCH) and Mean Corpuscular Hemoglobin Concentration (MCHC):**\n\t* MCH: 27.2 pg (Low)\n\t* MCHC: 32.8 g/dL (High)\nThese values are lower than the reference ranges, indicating a decrease in the average hemoglobin content of red blood cells.\n5. **Red Cell Distribution Width (RDW):** 13.6% (Elevated)\nThe elevated RDW suggests a variation in red blood cell size, which can be seen in iron deficiency anemia or other conditions affecting erythropoiesis.\n\n**Concerning Values:**\n\n1. **High PCV and MCV:** These values are concerning for polycythemia vera or other myeloproliferative disorders. Further testing, such as a bone marrow biopsy, may be necessary to confirm the diagnosis.\n2. **Low Hb and RBC Count:** The combination of low hemoglobin and red blood cell count suggests anemia, which can be caused by various factors, including iron deficiency, vitamin B12 or folate deficiency, or chronic disease.\n\n**Overall Patient Health Picture:**\n\nBased on these results, Yash M. Patel appears to have mild anemia with a high packed cell volume and macrocytosis. The elevated RDW suggests a variation in red blood cell size, which may be related to iron deficiency or other conditions affecting erythropoiesis.\n\n**Important Trends or Patterns:**\n\n1. **Polycythemia Vera:** The high PCV and MCV values suggest the possibility of polycythemia vera, a myeloproliferative disorder characterized by excessive production of red blood cells.\n2. **Iron Deficiency Anemia:** The low Hb and RBC count, combined with the elevated RDW, may indicate iron deficiency anemia.\n\n**Recommendations:**\n\n1. Further testing, such as a bone marrow biopsy, to confirm the diagnosis of polycythemia vera or other myeloproliferative disorders.\n2. Iron studies to evaluate for iron deficiency anemia.\n3. Vitamin B12 and folate levels to assess for deficiencies that may be contributing to the patient's anemia.\n4. Regular monitoring of hemoglobin and red blood cell counts to track the patient's response to treatment.\n\nIn conclusion, this CBC report reveals a complex picture of mild anemia with high packed cell volume and macrocytosis. Further testing and evaluation are necessary to determine the underlying cause of these findings and develop an effective treatment plan for Yash M. Patel."
+  }
+]

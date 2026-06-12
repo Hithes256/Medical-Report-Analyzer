@@ -1,0 +1,5 @@
+venv/
+Medical Report Analyzer/venv/
+__pycache__/
+*.pyc
+.env
